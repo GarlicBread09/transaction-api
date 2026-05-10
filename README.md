@@ -19,12 +19,12 @@ A Spring Boot REST API for storing purchase transactions in USD and retrieving t
 ### Prerequisites
 
 - Java 17+
-- Maven (or use the included `./mvnw` wrapper)
+- Maven 3.9+ (bundled with IntelliJ, VS Code, and most IDEs — no separate install needed if using an IDE)
 
 ### Start the application
 
 ```bash
-./mvnw spring-boot:run
+mvn spring-boot:run
 ```
 
 The API starts on `http://localhost:8080`.
